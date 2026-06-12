@@ -13,7 +13,6 @@
 role: Data Engineer
 focus: [ Pipelines, Knowledge Graphs, GenAI Apps, Cloud Orchestration ]
 currently: Migrating ADF → Databricks Workflows
-milestone: Accepted @ NODES 2025 | Neo4j Developer Conference 🏆
 ```
 
 ---
@@ -21,7 +20,7 @@ milestone: Accepted @ NODES 2025 | Neo4j Developer Conference 🏆
 ## `$ cat highlights.txt`
 
 - 🔧 Built end-to-end ingestion pipelines (bronze → silver) with data quality checks and validation
-- 🧠 Developed **MetaKG** — turns database metadata into a Knowledge Graph + NL chatbot for instant schema exploration *(NODES 2025)*
+- 🧠 Developed **MetaKG** — turns database metadata into a Knowledge Graph + NL chatbot for instant schema exploration
 - 🤖 Built a **RAG application** using Neo4j + LangChain
 - 🔄 Currently leading pipeline migration from ADF to full **Databricks Workflows**
 
